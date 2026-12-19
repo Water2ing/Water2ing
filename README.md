@@ -44,7 +44,10 @@
 <p>
   <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40"></a>
-  <a href="https://www.gnu.org/software/bash/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/bash/bash-original.svg" alt="Bash" title="Bash" width="40" height="40"></a>
+  <a href="https://www.gnu.org/software/bash/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/gnubash/F0F6FC">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/bash/bash-original.svg" alt="Bash" title="Bash" width="40" height="40">
+  </picture></a>
 </p>
 
 #### 🧠 AI, Machine Learning & Data Science
@@ -53,7 +56,10 @@
   <a href="https://pytorch.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="40" height="40"></a>
   <a href="https://scikit-learn.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" title="scikit-learn" width="40" height="40"></a>
   <a href="https://numpy.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="40" height="40"></a>
-  <a href="https://pandas.pydata.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/pandas/pandas-original.svg" alt="pandas" title="pandas" width="40" height="40"></a>
+  <a href="https://pandas.pydata.org/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/pandas/F0F6FC">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/pandas/pandas-original.svg" alt="pandas" title="pandas" width="40" height="40">
+  </picture></a>
 </p>
 
 #### ⚙️ Tools & Platforms
@@ -62,6 +68,9 @@
   <a href="https://www.linux.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40"></a>
   <a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"></a>
   <a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40"></a>
-  <a href="https://jupyter.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter" title="Jupyter" width="40" height="40"></a>
+  <a href="https://jupyter.org/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/jupyter/FF9E66">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter" title="Jupyter" width="40" height="40">
+  </picture></a>
   <a href="https://docs.pytest.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/pytest/pytest-original.svg" alt="pytest" title="pytest" width="40" height="40"></a>
 </p>
